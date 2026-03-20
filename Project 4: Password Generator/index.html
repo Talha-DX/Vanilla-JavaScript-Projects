@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Strong Password Generator</title>
+</head>
+
+<body>
+    <div class="box">
+        <h1>Password Generator</h1>
+        <div class="len">
+            <span>Password Length: </span>
+            <input type="text" id="length">
+        </div>
+        <div class="boxes">
+            <div>
+                <input type="checkbox" class="check1">
+                <span>Include Number</span>
+            </div>
+            <div>
+                <input type="checkbox" class="check2">
+                <span>Include UpperCase</span>
+            </div>
+            <div>
+                <input type="checkbox" class="check3">
+                <span>Include Special Character</span>
+            </div>
+        </div>
+        <div>
+            <button id="btn1" onclick="generate()">
+                Generate Password
+            </button>
+            <button id="btn2" onclick="reset()">
+                Reset
+            </button>
+        </div>
+        <div class="answer">
+            <h3 id="ans"></h3>
+        </div>
+    </div>
+
+    <script src="practice.js"></script>
+</body>
+
+</html>

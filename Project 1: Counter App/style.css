@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 2px 2px 10px;
+}
+.box1{
+    padding: 20px;
+}
+.box2{
+    padding: 20px;
+}
+.box2 button{
+    padding: 10px;
+}
+.box3 p{
+    padding: 10px;
+}

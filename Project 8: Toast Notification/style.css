@@ -1,0 +1,171 @@
+/* *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    background-color: rgb(218, 89, 89);
+}
+
+.box{
+    background-color: black;
+    padding: 20px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.box .btx{
+    gap: 10px;
+}
+.box button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+}
+
+.sign{
+    width: 240px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    /* position: relative; */
+    /* position: absolute;
+    top: 0;
+    left: 10;
+    animation: ontop 0.2s ease-in;
+}
+
+.sign::after{
+   content: 's';
+   position: absolute;
+   width: 100%;
+   bottom: 0;
+   left: 0;
+   background-color: black;
+}
+
+@keyframes ontop {
+    0%{
+        transform: translateY(-100);
+    }
+    100%{
+        transform: translateY(0);
+    } */
+/* } */ */
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    background-color: rgb(218, 89, 89);
+}
+
+/* Parent should be positioning context */
+.box{
+    position: relative;
+    background-color: black;
+    padding: 20px;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* FIX: gap only works with flex/grid */
+.box .btx{
+    display: flex;
+    gap: 10px;
+}
+
+.box button{
+    padding: 10px;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Fixed positioning + animation */
+.sign{
+    width: 240px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+
+    background-color: white;
+
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    animation: ontop 0.5s ease-in;
+}
+
+.red{
+    background-color: red;
+    color: white;
+}
+.red::after{
+    background-color: pink;
+}
+
+
+/* Cleaner pseudo-element */
+.sign::after{
+    content: '';
+    position: absolute;
+    height: 5px;
+    bottom: 0;
+    left: 0;
+    background-color: rgb(25, 214, 25);
+
+    width: 100%;
+    transform-origin: left;
+    animation: progress 4s linear forwards;
+}
+
+@keyframes progress {
+    from{
+        transform: scaleX(1);
+    }
+    to{
+        transform: scaleX(0);
+    }
+}
+
+/* Fixed animation units */
+@keyframes ontop {
+    from{
+        transform: translateX(-100%);
+    }
+    to{
+        transform: translateX(0);
+    }
+}

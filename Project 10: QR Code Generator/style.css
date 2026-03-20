@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+.txt{
+    position: absolute;
+    top: 40px;
+}
+
+.QR{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-direction: column;
+}
+.QR .name h2{
+    font-size: 1.6rem;
+    color: rgb(105, 103, 103);
+}
+.QR .name{
+    padding: 10px;
+    border-bottom: 2px solid silver;
+}
+
+.QR .input {
+    border-top: 2px solid silver;
+    padding: 15px 0 0 0;
+}
+.QR .input input{
+    padding: 10px;
+    font-size: 0.8rem;
+    width: 250px;
+}
